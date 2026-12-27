@@ -1,0 +1,1 @@
+./rec 1000000000000 4  -> real 70m24s, user 281m11s (4 cores, 15 GB machine)
